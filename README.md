@@ -1,1 +1,6 @@
+### Hey, I'm Marko Radak 👋
+> A full-stack engineer and founder blending product design, AI, and scalable architecture into cohesive user experiences.
+
+Full-stack software engineer and founder with over 10 years of experience shipping production systems across eCommerce, SaaS, IoT, and agency environments. Core strengths in frontend architecture (React / Next), multi-tenant platform design, and integrating generative AI into product workflows - grounded in 15+ years of graphic engineering and design practice that shapes how technical decisions become product experience. Led distributed engineering and design teams of 10+ across three countries and personally architected systems for McDonald's, Philips, Pampers, and Hugo Boss. Throughout 2025, co-founded and sole-engineered a white-label eCommerce SaaS from zero to 20+ active tenants processing over 1,000 orders per month. Most recently shipped 7 independent products end-to-end — spanning native desktop apps, AI platforms, developer tools, and a custom calculation engine - each built solo and verified through real GitHub activity using one of those very tools.
+
 [![Verified](https://checkmarked.dev/badge/markoradak)](https://checkmarked.dev/verify/markoradak)
